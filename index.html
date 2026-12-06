@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кав'ярня Липа, демо-концепт</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: calm single column, linden-green frame, honey accent, cards on a pale leaf-grey ground */
+:root{
+  --bg:#f3f5ef; --surface:#ffffff; --ink:#1f2d24; --muted:#5b6a5f;
+  --green:#2f4a3a; --honey:#c28a1e; --line:#dde3d6; --on-green:#f3f5ef;
+  --display:"Comfortaa","Trebuchet MS",sans-serif; --body:"Manrope","Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141b16; --surface:#1d2721; --ink:#e9efe6; --muted:#9fb0a3;
+    --green:#a9c8b4; --honey:#e0a93a; --line:#2c3a31; --on-green:#141b16; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141b16; --surface:#1d2721; --ink:#e9efe6; --muted:#9fb0a3;
+  --green:#a9c8b4; --honey:#e0a93a; --line:#2c3a31; --on-green:#141b16; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.2;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--honey);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--honey);color:#1f1a0c;font-size:14px;padding:8px 0;text-align:center}
+.demo .wrap{display:block}
+.demo b{font-weight:700}
+</style>
+<div class="demo" role="note"><div class="wrap"><b>Демо-концепт</b> для «Кав'ярні Липа». Це не офіційний сайт закладу: тексти й структура умовні.</div></div>
+
+<style>
+header.top{padding:18px 0;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:22px;color:var(--green);text-decoration:none}
+.brand svg{width:30px;height:30px;fill:var(--green)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);font-weight:500;font-size:15px;padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink);border-bottom-color:var(--honey)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" id="top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C5.5 17 2.5 13 2.5 9.3A4.8 4.8 0 0 1 12 8a4.8 4.8 0 0 1 9.5 1.3C21.5 13 18.5 17 12 22z"/><path d="M12 8V2.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" style="stroke:var(--green)"/></svg>
+      Липа
+    </a>
+    <nav aria-label="Розділи сторінки">
+      <a href="#vitryna">Вітрина</a>
+      <a href="#chai">Чаї</a>
+      <a href="#kontakty">Як нас знайти</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;gap:22px;max-width:760px}
+.hero h1{font-size:clamp(30px,6vw,46px);color:var(--green)}
+.hero p{margin:0;color:var(--muted);font-size:19px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid var(--green)}
+.btn.primary{background:var(--green);color:var(--on-green)}
+.btn.ghost{color:var(--green)}
+.btn:hover{border-color:var(--honey)}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <h1>Кава, десерти власного виробництва та натуральні чаї</h1>
+    <p>Затишне місце в ЖК Варшавський Плюс. Зазирніть на вітрину, оберіть щось смачне й заходьте на каву.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://t.me/lipa_cafe">Актуальна вітрина в Telegram</a>
+      <a class="btn ghost" href="#kontakty">Як нас знайти</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:36px 0}
+.sec h2{font-size:clamp(24px,4.5vw,32px);color:var(--green);margin-bottom:8px}
+.sec .lead{margin:0 0 24px;color:var(--muted);max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.card .tag{font-size:13px;font-weight:700;color:var(--honey);text-transform:uppercase;letter-spacing:.04em}
+.card h3{font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.note{margin-top:20px;font-size:14px;color:var(--muted)}
+</style>
+<section class="sec" id="vitryna">
+  <div class="wrap">
+    <h2>На вітрині</h2>
+    <p class="lead">Десерти, які ми робимо самі. Склад вітрини змінюється, тому свіжі позиції та ціни завжди публікуємо в Telegram-каналі.</p>
+    <div class="grid">
+      <article class="card"><span class="tag">Десерти</span><h3>Чізкейк «Фісташка»</h3><p>Міні-формат до кави.</p></article>
+      <article class="card"><span class="tag">Десерти</span><h3>Панна-котта з апельсином</h3><p>Порційний десерт.</p></article>
+      <article class="card"><span class="tag">Десерти</span><h3>Вафельний торт</h3><p>Для тих, хто любить хрусткий смак.</p></article>
+      <article class="card"><span class="tag">Випічка</span><h3>Запіканка в шоколаді з родзинками</h3><p>Продається на вагу.</p></article>
+      <article class="card"><span class="tag">Солоне</span><h3>Млинці солоні</h3><p>Щось ситне до чаю чи кави.</p></article>
+      <article class="card"><span class="tag">Батончики</span><h3>З горіхами та сухофруктами</h3><p>Зручно взяти з собою.</p></article>
+    </div>
+    <p class="note">Позиції на цій сторінці узято як приклади з каналу закладу. Фото й актуальний асортимент підтягнуться з вашого Telegram.</p>
+  </div>
+</section>
+
+<style>
+.tea{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tea .wrap{display:grid;gap:14px;max-width:760px}
+.tea ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.tea li{display:flex;gap:12px;align-items:flex-start}
+.tea li::before{content:"";flex:0 0 10px;height:10px;margin-top:9px;border-radius:50%;background:var(--honey)}
+</style>
+<section class="sec tea" id="chai">
+  <div class="wrap">
+    <h2>Натуральні чаї</h2>
+    <ul>
+      <li>Можна випити на місці з десертом.</li>
+      <li>Можна купити в баночці й заварити вдома.</li>
+      <li>Для частини позицій вказуємо КБЖВ на 100 г, щоб вибір був свідомим.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.contacts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:start}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:10px}
+.box h3{font-size:18px;color:var(--green)}
+.box p{margin:0}
+.ph{color:var(--muted);font-size:14px}
+.link{font-weight:700;color:var(--green)}
+</style>
+<section class="sec contacts" id="kontakty">
+  <div class="wrap">
+    <div class="box">
+      <h3>Адреса</h3>
+      <p>ЖК Варшавський Плюс,<br>вул. Івана Виговського, 44</p>
+      <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=50.5055665,30.4087726">Відкрити на карті Google</a>
+    </div>
+    <div class="box">
+      <h3>Години роботи</h3>
+      <p>Пн–Нд: уточнюється</p>
+      <p class="ph">Приклад: тут з'являться ваші справжні години роботи, коли ви їх підтвердите.</p>
+    </div>
+    <div class="box">
+      <h3>Нас можна знайти тут</h3>
+      <p>Новинки, ціни й актуальні позиції публікуємо в Telegram.</p>
+      <a class="link" href="https://t.me/lipa_cafe">t.me/lipa_cafe</a>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px}
+</style>
+<footer>
+  <div class="wrap">Демо-концепт сторінки для «Кав'ярні Липа». Не є офіційним сайтом закладу. Усі тексти й розташування блоків можна змінити за вашим бажанням.</div>
+</footer>
+
+</body>
+</html>
