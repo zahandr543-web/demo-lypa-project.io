@@ -76,6 +76,8 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--honey)}
 .btn.primary{background:var(--green);color:var(--on-green)}
 .btn.ghost{color:var(--green)}
 .btn:hover{border-color:var(--honey)}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--muted)}
+.open::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--honey)}
 </style>
 <section class="hero">
   <div class="wrap">
@@ -85,6 +87,7 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--honey)}
       <a class="btn primary" href="https://t.me/lipa_cafe">Актуальна вітрина в Telegram</a>
       <a class="btn ghost" href="#kontakty">Як нас знайти</a>
     </div>
+    <span class="open">Щодня з 08:00 до 20:00</span>
   </div>
 </section>
 
@@ -97,7 +100,6 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--honey)}
 .card .tag{font-size:13px;font-weight:700;color:var(--honey);text-transform:uppercase;letter-spacing:.04em}
 .card h3{font-size:19px}
 .card p{margin:0;color:var(--muted);font-size:15px}
-.note{margin-top:20px;font-size:14px;color:var(--muted)}
 </style>
 <section class="sec" id="vitryna">
   <div class="wrap">
@@ -111,7 +113,6 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--honey)}
       <article class="card"><span class="tag">Солоне</span><h3>Млинці солоні</h3><p>Щось ситне до чаю чи кави.</p></article>
       <article class="card"><span class="tag">Батончики</span><h3>З горіхами та сухофруктами</h3><p>Зручно взяти з собою.</p></article>
     </div>
-    <p class="note">Позиції на цій сторінці узято як приклади з каналу закладу. Фото й актуальний асортимент підтягнуться з вашого Telegram.</p>
   </div>
 </section>
 
@@ -128,7 +129,7 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--honey)}
     <ul>
       <li>Можна випити на місці з десертом.</li>
       <li>Можна купити в баночці й заварити вдома.</li>
-      <li>Для частини позицій вказуємо КБЖВ на 100 г, щоб вибір був свідомим.</li>
+      <li>Для частини позицій вказуємо калорійність і вміст білків, жирів та вуглеводів на 100 г, щоб вибір був свідомим.</li>
     </ul>
   </div>
 </section>
@@ -138,7 +139,6 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--honey)}
 .box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:10px}
 .box h3{font-size:18px;color:var(--green)}
 .box p{margin:0}
-.ph{color:var(--muted);font-size:14px}
 .link{font-weight:700;color:var(--green)}
 </style>
 <section class="sec contacts" id="kontakty">
@@ -150,8 +150,7 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--honey)}
     </div>
     <div class="box">
       <h3>Години роботи</h3>
-      <p>Пн–Нд: уточнюється</p>
-      <p class="ph">Приклад: тут з'являться ваші справжні години роботи, коли ви їх підтвердите.</p>
+      <p>Щодня: 08:00–20:00</p>
     </div>
     <div class="box">
       <h3>Нас можна знайти тут</h3>
